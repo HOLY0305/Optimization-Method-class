@@ -29,3 +29,11 @@
 ## `escape_time_metadata.json`
 
 记录实验设计、阈值选择历史、随机种子、软件版本、停止规则、统计不确定性计算方式和生成文件列表。`runtime_seconds` 是原始运行记录，不是未来机器上的耗时保证。
+
+## `population_spectrum_check.csv`（36 行）
+
+每行对应一个 `(tau, epsilon, mode)` 总体扰动组合。包括理论局部乘子、由一次数值总体更新得到的实测乘子、绝对误差、对三个模态的投影以及容量残差。参数网格为 6 个 `tau`、2 个扰动幅度与 3 个模态。
+
+## `threshold_sensitivity.csv`（36 行）
+
+每行对应一个 `(tau, sample_size, threshold_h)` 组合，含数据集数、严格终态前命中数及比例、Wilson 95% 区间、终态命中数和命中条件下的中位迭代数。该表由已保存的 480 份轨迹离线重算，不运行聚类模拟。

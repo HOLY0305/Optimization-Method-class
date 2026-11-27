@@ -2,17 +2,20 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-The PDF is the complete single-column version of the course paper. Its six in-paper figures are supplied as editable SVG and 300 dpi PNG files under figures/svg/ and figures/png/.
+This directory contains the final single-column course-paper PDF and its seven in-paper figures. Each figure is supplied as an editable SVG and a 300 dpi PNG; Figures 1 and 7 also have vector PDF versions.
 
-| Paper figure | Asset name | Source figure | Notes |
-|---:|---|---|---|
-| 1 | fig01_modeling_and_analysis | Figure A | Modeling, alternating Lloyd updates, and analysis overview |
-| 2 | fig02_capacity_assignment | Figure B | Four-point capacity assignment; in-figure title removed |
-| 3 | fig03_gaussian_perturbation | Figure C | Gaussian configuration and interface perturbation; in-figure title removed |
-| 4 | fig04_empirical_hit_fraction | Figure E | Saved strict pre-terminal hit fractions and Wilson intervals; in-figure title removed |
-| 5 | fig05_conditional_hit_iterations | Figure F | Conditional hit-iteration medians and bootstrap intervals; in-figure title removed |
-| 6 | fig06_high_mode_trajectories | Figure G | Selected saved high-mode trajectories |
+| Paper figure | Asset name | Description |
+|---:|---|---|
+| 1 | `fig01_modeling_and_analysis` | Fixed-capacity model, Lloyd alternating updates, and analysis framework; synchronized with population-spectrum verification and finite-sample behavior |
+| 2 | `fig02_capacity_assignment` | Four-point fixed-capacity assignment example |
+| 3 | `fig03_gaussian_perturbation` | Three-center Gaussian configuration and interface perturbation |
+| 4 | `fig04_empirical_hit_fraction` | Strict preterminal hit fractions and Wilson intervals |
+| 5 | `fig05_conditional_hit_iterations` | Conditional median hit iterations and bootstrap intervals |
+| 6 | `fig06_high_mode_trajectories` | Selected high-mode trajectory examples |
+| 7 | `fig07_local_spectrum_verification` | Measured and theoretical multipliers for the population local spectrum |
 
-The PNG files are raster previews of the corresponding final figure artwork. The SVG files preserve editable vector elements. Figure D was not part of the paper and is not included.
+Figures 4–7 present saved experimental results or trajectories. Their data and reproduction notes are in the repository's `results/`, `experiments/`, and `docs/` directories. Figure D is not included because it is not used in the paper.
 
-The PDF and figure assets are distributed under the repository's [CC BY 4.0 license](../DATA_LICENSE.md).
+The PDF and figures are distributed under the repository's [CC BY 4.0 license](../DATA_LICENSE.md).
+
+Final paper PDF: [`PAPER_LLOYD_COURSE_FINAL.pdf`](PAPER_LLOYD_COURSE_FINAL.pdf).
